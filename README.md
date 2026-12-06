@@ -20,4 +20,4 @@ With `gradebot.exe` in the project folder, run:
 
   powershell
   
-  .\gradebot.exe project1 --dir . --run "py main.py"
+  .\gradebot.exe project-1 --dir . --run "py main.py"
