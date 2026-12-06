@@ -2,13 +2,13 @@
 
 Python can be installed from [python.org](https://www.python.org/downloads/windows/).
 
-Check that Python is available:
+### Check that Python is available:
 
   powershell
   
   py --version
   
-Run the database:
+### Run the database:
 
   powershell
   
